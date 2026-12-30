@@ -2,3 +2,4 @@ python-telegram-bot[job-queue]>=20.0
 aiohttp
 requests>=2.25.0
 flask
+bs4
